@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Sadeem — The World Beyond the Silence",
+  "short_name": "Sadeem",
+  "description": "An original cinematic puzzle-platformer. Guide Mira through eight chapters of a world that forgot how to sound.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "orientation": "landscape",
+  "background_color": "#061112",
+  "theme_color": "#061112",
+  "lang": "en",
+  "dir": "auto",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
